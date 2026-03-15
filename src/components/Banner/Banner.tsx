@@ -1,9 +1,9 @@
 "use client";
 
 import Image from "next/image";
-import { GrSecure } from "react-icons/gr";
-import { IoFastFood } from "react-icons/io5";
-import { GiFoodTruck } from "react-icons/gi";
+import { GiCoffeeBeans } from "react-icons/gi";
+import { FaMugHot } from "react-icons/fa";
+import { IoSnow } from "react-icons/io5";
 import { ASSETS } from "@/lib/constants";
 
 /* Inline style object for dynamic bg image (Tailwind can't use ASSETS in class names). Typed as CSSProperties for TS */
@@ -18,7 +18,7 @@ const bgImageStyle: React.CSSProperties = {
 };
 
 /**
- * Banner – "Premium Blend Coffee" section: image, copy, feature icons (GrSecure, IoFastFood, GiFoodTruck), Tea Lover sidebar.
+ * Banner – "Premium Blend Coffee" section: image, copy, feature icons (GiCoffeeBeans, FaMugHot, IoSnow), Tea Lover sidebar.
  * id="about" is the target for Navbar /#about link.
  */
 export function Banner() {
@@ -56,7 +56,7 @@ export function Banner() {
                 <div className="grid grid-cols-2 gap-6">
                   <div className="space-y-5">
                     <div data-aos="fade-up" className="flex items-center gap-3">
-                      <GrSecure className="text-2xl h-12 w-12 shadow-sm p-3 rounded-full bg-red-100" />
+                      <GiCoffeeBeans className="text-2xl h-12 w-12 shadow-sm p-3 rounded-full bg-amber-100 text-amber-800" />
                       <span>Premium Coffee</span>
                     </div>
                     <div
@@ -64,7 +64,7 @@ export function Banner() {
                       data-aos-delay="300"
                       className="flex items-center gap-3"
                     >
-                      <IoFastFood className="text-2xl h-12 w-12 shadow-sm p-3 rounded-full bg-orange-100" />
+                      <FaMugHot className="text-2xl h-12 w-12 shadow-sm p-3 rounded-full bg-orange-200 text-orange-800" />
                       <span>Hot Coffee</span>
                     </div>
                     <div
@@ -72,7 +72,7 @@ export function Banner() {
                       data-aos-delay="500"
                       className="flex items-center gap-3"
                     >
-                      <GiFoodTruck className="text-4xl h-12 w-12 shadow-sm p-3 rounded-full bg-yellow-100" />
+                      <IoSnow className="text-2xl h-12 w-12 shadow-sm p-3 rounded-full bg-sky-100 text-sky-700" />
                       <span>Cold Coffee</span>
                     </div>
                   </div>
