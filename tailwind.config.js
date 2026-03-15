@@ -5,11 +5,13 @@ const config = {
   theme: {
     extend: {
       fontFamily: {
+        /* Used as font-cursive, font-cursive2 in components; load in globals.css */
         sans: ["Poppins", "sans-serif"],
         cursive: ["Pacifico", "Sriracha", "cursive"],
         cursive2: ["Sriracha", "cursive"],
       },
       colors: {
+        /* Brand colors: primary/secondary for buttons and gradients; brandDark for hero/banner bg */
         primary: "#854d3d",
         secondary: "#4a1e1b",
         brandDark: "#270c03",

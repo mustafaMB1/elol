@@ -4,11 +4,13 @@ import Image from "next/image";
 import { servicesData } from "@/data/services";
 
 /**
- * Services - coffee types in cards (learn: .map() to render lists, key prop, hover states).
+ * Services – grid of coffee cards (Espresso, Americano, Cappuccino).
+ * id="services" is the target for Navbar link /#services. Staggered AOS delay per card from data.
  */
 export function Services() {
   return (
     <>
+      {/* Anchor for in-page link from Navbar (e.g. /#services) */}
       <span id="services" />
       <div className="py-10">
         <div className="container">
@@ -17,6 +19,7 @@ export function Services() {
               Best Coffee For You
             </h1>
           </div>
+          {/* group = parent for group-hover on child; key required for list items in React */}
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-14 md:gap-5 place-items-center">
             {servicesData.map((service) => (
               <div

@@ -1,6 +1,8 @@
 import type { ServiceItem } from "@/types";
 
-/** Service/coffee types data - used by Services section (learn: mapping over arrays) */
+/**
+ * Coffee types for the Services grid. aosDelay (ms string) controls staggered AOS fade-up per card.
+ */
 export const servicesData: ServiceItem[] = [
   {
     id: 1,

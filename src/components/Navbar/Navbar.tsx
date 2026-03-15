@@ -6,13 +6,15 @@ import { navMenuItems } from "@/data/menu";
 import { ASSETS } from "@/lib/constants";
 
 /**
- * Navbar - top navigation with logo and links (learn: mapping over data, semantic HTML).
+ * Navbar – top bar with logo, nav links, and Order button.
+ * Uses Next.js Image for optimized logo; data from @/data/menu; AOS for fade-down on scroll.
  */
 export function Navbar() {
   return (
     <div className="bg-gradient-to-r from-secondary to-secondary/90 shadow-md bg-gray-900 text-white">
       <div className="container py-2">
         <div className="flex justify-between items-center">
+          {/* Logo + brand name. data-aos-once="true" = animate only once when in view */}
           <div data-aos="fade-down" data-aos-once="true">
             <a
               href="#"
@@ -28,6 +30,7 @@ export function Navbar() {
               Coffee Cafe
             </a>
           </div>
+          {/* Nav links (hidden on small screens) + Order CTA. key={menu.id} required when mapping */}
           <div
             data-aos="fade-down"
             data-aos-once="true"

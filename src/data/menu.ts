@@ -1,6 +1,8 @@
 import type { NavMenuItem } from "@/types";
 
-/** Navigation menu items - used by Navbar (learn: data-driven UI) */
+/**
+ * Navigation menu items consumed by Navbar. Links use hash fragments (#services, #about) for in-page scroll.
+ */
 export const navMenuItems: NavMenuItem[] = [
   { id: 1, name: "Home", link: "/#" },
   { id: 2, name: "Services", link: "/#services" },

@@ -1,6 +1,8 @@
 import type { TestimonialItem } from "@/types";
 
-/** Testimonial entries for the carousel (learn: external data in components) */
+/**
+ * Testimonial entries for the Testimonials carousel. img URLs are external (picsum.photos); allow in next.config images.remotePatterns.
+ */
 export const testimonialData: TestimonialItem[] = [
   {
     id: 1,

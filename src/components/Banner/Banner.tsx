@@ -6,6 +6,7 @@ import { IoFastFood } from "react-icons/io5";
 import { GiFoodTruck } from "react-icons/gi";
 import { ASSETS } from "@/lib/constants";
 
+/* Inline style object for dynamic bg image (Tailwind can't use ASSETS in class names). Typed as CSSProperties for TS */
 const bgImageStyle: React.CSSProperties = {
   backgroundImage: `url(${ASSETS.bannerBg})`,
   backgroundColor: "#270c03",
@@ -17,7 +18,8 @@ const bgImageStyle: React.CSSProperties = {
 };
 
 /**
- * Banner - about/promo section with feature highlights (learn: inline styles, grid layout).
+ * Banner – "Premium Blend Coffee" section: image, copy, feature icons (GrSecure, IoFastFood, GiFoodTruck), Tea Lover sidebar.
+ * id="about" is the target for Navbar /#about link.
  */
 export function Banner() {
   return (

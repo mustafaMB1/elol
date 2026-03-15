@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { ASSETS } from "@/lib/constants";
 
+/* Background from constants; style object needed because URL comes from JS */
 const backgroundStyle: React.CSSProperties = {
   backgroundImage: `url(${ASSETS.appStoreBg})`,
   backgroundPosition: "center",
@@ -13,7 +14,8 @@ const backgroundStyle: React.CSSProperties = {
 };
 
 /**
- * AppStore - mobile app promo with store badges (learn: external links, responsive images).
+ * AppStore – promo strip: "Coffee Cafe is available for Android and IOS" + Play Store & App Store badge images.
+ * Links (href="#") are placeholders; replace with real store URLs when deploying.
  */
 export function AppStore() {
   return (

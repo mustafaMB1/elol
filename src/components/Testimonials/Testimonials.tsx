@@ -6,7 +6,8 @@ import type { Settings } from "react-slick";
 import { testimonialData } from "@/data/testimonials";
 
 /**
- * Testimonials - customer reviews carousel (learn: third-party Slider, responsive settings).
+ * Testimonials – carousel of customer review cards (avatar, quote, name) via react-slick.
+ * settings typed as Settings from react-slick; responsive breakpoints control slidesToShow (3 → 2 → 1).
  */
 export function Testimonials() {
   const settings: Settings = {
@@ -60,6 +61,7 @@ export function Testimonials() {
         </div>
         <div data-aos="zoom-in">
           <Slider {...settings}>
+            {/* Each slide is a card; data.img can be external (picsum.photos) – allowed in next.config images.remotePatterns */}
             {testimonialData.map((data) => (
               <div className="my-6" key={data.id}>
                 <div className="flex flex-col gap-4 shadow-lg py-8 px-6 mx-4 rounded-xl bg-primary/10 relative">

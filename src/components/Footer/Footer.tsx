@@ -14,13 +14,15 @@ const bgImageStyle: React.CSSProperties = {
 };
 
 /**
- * Footer - links, address, social (learn: repeated lists, external links, accessibility).
+ * Footer – brand, tagline, YouTube link, two link columns (same footerLinks), address, social icons.
+ * aria-label on icon links improves accessibility; target="_blank" + rel="noreferrer" for external links.
  */
 export function Footer() {
   return (
     <div style={bgImageStyle} className="text-white">
       <div className="bg-black/40 min-h-[400px]">
         <div className="container grid md:grid-cols-3 pb-20 pt-5">
+          {/* Company block: name, tagline, YouTube CTA */}
           <div className="py-8 px-4">
             <a
               href="#"
@@ -42,6 +44,7 @@ export function Footer() {
             </a>
           </div>
           <div className="col-span-2 grid grid-cols-2 sm:grid-cols-3 md:pl-10">
+            {/* Same footerLinks used twice with different key prefixes to avoid React key collision */}
             <div className="py-8 px-4">
               <h2 className="text-xl font-semibold sm:text-left mb-3">
                 Important Links
@@ -76,6 +79,7 @@ export function Footer() {
                 ))}
               </ul>
             </div>
+            {/* Address + social icons. aria-label for screen readers on icon-only links */}
             <div className="py-8 px-4 col-span-2 sm:col-auto">
               <h2 className="text-xl font-semibold sm:text-left mb-3">
                 Address

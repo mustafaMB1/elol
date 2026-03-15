@@ -1,6 +1,8 @@
 import type { FooterLinkItem } from "@/types";
 
-/** Footer link groups (learn: reusing same data in multiple sections) */
+/**
+ * Footer link list. Reused in Footer for both "Important Links" and "Quick Links" columns.
+ */
 export const footerLinks: FooterLinkItem[] = [
   { title: "Home", link: "/#" },
   { title: "About", link: "/#about" },

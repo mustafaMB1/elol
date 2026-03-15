@@ -4,13 +4,15 @@ import Image from "next/image";
 import { ASSETS } from "@/lib/constants";
 
 /**
- * Hero - main landing section with headline and CTA (learn: layout with grid, AOS attributes).
+ * Hero – main above-the-fold section: headline, CTA button, hero image with decorative badges.
+ * Grid: 1 col on mobile, 2 on sm+; order-2/order-1 swaps text and image on mobile for better UX.
  */
 export function Hero() {
   return (
     <div className="min-h-[550px] sm:min-h-[600px] bg-brandDark flex justify-center items-center text-white">
       <div className="container pb-8 sm:pb-0">
         <div className="grid grid-cols-1 sm:grid-cols-2">
+          {/* Left: headline + CTA. order-2 on mobile so image appears first */}
           <div className="flex flex-col justify-center gap-6 pt-12 sm:pt-0 text-center sm:text-left order-2 sm:order-1">
             <h1
               data-aos="fade-up"
@@ -36,6 +38,7 @@ export function Hero() {
               </button>
             </div>
           </div>
+          {/* Right: hero image (spin = CSS rotation) + overlay badges. position relative for absolute children */}
           <div
             data-aos="zoom-in"
             data-aos-duration="300"

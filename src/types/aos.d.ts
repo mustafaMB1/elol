@@ -1,3 +1,6 @@
+/**
+ * Type declaration for the 'aos' package (no @types/aos). Tells TypeScript how AOS is used in page.tsx.
+ */
 declare module "aos" {
   interface AOSOptions {
     offset?: number;
