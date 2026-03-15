@@ -1,49 +1,34 @@
+"use client";
 
 import { FaFacebook, FaInstagram, FaLinkedin } from "react-icons/fa6";
-const FooterBg = "/coffee-footer.jpg";
+import { footerLinks } from "@/data/footer";
+import { ASSETS } from "@/lib/constants";
 
-const FooterLinks = [
-  {
-    title: "Home",
-    link: "/#",
-  },
-  {
-    title: "About",
-    link: "/#about",
-  },
-  {
-    title: "Contact",
-    link: "/#contact",
-  },
-  {
-    title: "Blog",
-    link: "/#blog",
-  },
-];
-
-const bgImage = {
-  backgroundImage: `url(${FooterBg})`,
+const bgImageStyle: React.CSSProperties = {
+  backgroundImage: `url(${ASSETS.footerBg})`,
   backgroundPosition: "center",
   backgroundRepeat: "no-repeat",
   backgroundSize: "cover",
   minHeight: "400px",
   width: "100%",
 };
-const Footer = () => {
+
+/**
+ * Footer - links, address, social (learn: repeated lists, external links, accessibility).
+ */
+export function Footer() {
   return (
-    <div style={bgImage} className=" text-white">
+    <div style={bgImageStyle} className="text-white">
       <div className="bg-black/40 min-h-[400px]">
         <div className="container grid md:grid-cols-3 pb-20 pt-5">
-          {/* company details */}
           <div className="py-8 px-4">
             <a
               href="#"
-              className="font-semibold tracking-widest text-2xl sm:text-3xl font-cursive
-"
+              className="font-semibold tracking-widest text-2xl sm:text-3xl font-cursive"
             >
               Coffee Cafe
             </a>
-            <p className="  pt-4">
+            <p className="pt-4">
               Crafted Coffee, Cozy Vibes, Unforgettable Moments – Your Perfect
               Espresso Escape
             </p>
@@ -56,63 +41,56 @@ const Footer = () => {
               Visit our YouTube Channel
             </a>
           </div>
-
-          {/* Footer links */}
           <div className="col-span-2 grid grid-cols-2 sm:grid-cols-3 md:pl-10">
             <div className="py-8 px-4">
-              <h1 className="text-xl font-semibold sm:text-left mb-3">
+              <h2 className="text-xl font-semibold sm:text-left mb-3">
                 Important Links
-              </h1>
+              </h2>
               <ul className="space-y-3">
-                {FooterLinks.map((data, index) => (
-                  <li key={index}>
+                {footerLinks.map((item, index) => (
+                  <li key={`important-${index}`}>
                     <a
-                      href={data.link}
+                      href={item.link}
                       className="inline-block hover:scale-105 duration-200"
                     >
-                      {data.title}
+                      {item.title}
                     </a>
                   </li>
                 ))}
               </ul>
             </div>
-            {/* second col links */}
             <div className="py-8 px-4">
-              <h1 className="text-xl font-semibold sm:text-left mb-3">
+              <h2 className="text-xl font-semibold sm:text-left mb-3">
                 Quick Links
-              </h1>
+              </h2>
               <ul className="space-y-3">
-                {FooterLinks.map((data, index) => (
-                  <li key={index}>
+                {footerLinks.map((item, index) => (
+                  <li key={`quick-${index}`}>
                     <a
-                      href={data.link}
-                      className="inline-block hover:scale-105 duration-200 "
+                      href={item.link}
+                      className="inline-block hover:scale-105 duration-200"
                     >
-                      {data.title}
+                      {item.title}
                     </a>
                   </li>
                 ))}
               </ul>
             </div>
-
-            {/* Company Address */}
             <div className="py-8 px-4 col-span-2 sm:col-auto">
-              <h1 className="text-xl font-semibold sm:text-left mb-3">
+              <h2 className="text-xl font-semibold sm:text-left mb-3">
                 Address
-              </h1>
+              </h2>
               <div>
-                <p className="mb-3">arnob_t78@yahoo.com</p>
+                <p className="mb-3">email@example.com</p>
                 <p>+49 123456789</p>
-
-                {/* social links */}
                 <div className="flex items-center gap-3 mt-6">
-                  <a href="#">
+                  <a href="#" aria-label="Instagram">
                     <FaInstagram className="text-3xl hover:text-primary duration-300" />
                   </a>
-                  <a href="#">
+                  <a href="#" aria-label="Facebook">
                     <FaFacebook className="text-3xl hover:text-primary duration-200" />
                   </a>
-                  <a href="#">
+                  <a href="#" aria-label="LinkedIn">
                     <FaLinkedin className="text-3xl hover:text-primary duration-200" />
                   </a>
                 </div>
@@ -123,6 +101,4 @@ const Footer = () => {
       </div>
     </div>
   );
-};
-
-export default Footer;
+}

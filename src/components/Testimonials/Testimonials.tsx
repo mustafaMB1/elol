@@ -1,35 +1,15 @@
+"use client";
 
+import Image from "next/image";
 import Slider from "react-slick";
+import type { Settings } from "react-slick";
+import { testimonialData } from "@/data/testimonials";
 
-const TestimonialData = [
-  {
-    id: 1,
-    name: "Dilshad",
-    text: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Eaque reiciendis inventore iste ratione ex alias quis magni at optio",
-    img: "https://picsum.photos/101/101",
-  },
-  {
-    id: 2,
-    name: "Sabir ali",
-    text: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Eaque reiciendis inventore iste ratione ex alias quis magni at optio",
-    img: "https://picsum.photos/102/102",
-  },
-  {
-    id: 3,
-    name: "Dipankar kumar",
-    text: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Eaque reiciendis inventore iste ratione ex alias quis magni at optio",
-    img: "https://picsum.photos/104/104",
-  },
-  {
-    id: 5,
-    name: "Satya Narayan",
-    text: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Eaque reiciendis inventore iste ratione ex alias quis magni at optio",
-    img: "https://picsum.photos/103/103",
-  },
-];
-
-const Testimonials = () => {
-  var settings = {
+/**
+ * Testimonials - customer reviews carousel (learn: third-party Slider, responsive settings).
+ */
+export function Testimonials() {
+  const settings: Settings = {
     dots: true,
     arrows: false,
     infinite: true,
@@ -70,7 +50,6 @@ const Testimonials = () => {
   return (
     <div className="py-10 mb-10">
       <div className="container">
-        {/* header section */}
         <div className="mb-10">
           <h1
             data-aos="fade-up"
@@ -79,29 +58,26 @@ const Testimonials = () => {
             Testimonials
           </h1>
         </div>
-
-        {/* Testimonial cards */}
         <div data-aos="zoom-in">
           <Slider {...settings}>
-            {TestimonialData.map((data) => (
+            {testimonialData.map((data) => (
               <div className="my-6" key={data.id}>
-                <div
-                  className="flex flex-col gap-4 shadow-lg py-8 px-6 mx-4 rounded-xl  bg-primary/10 relative"
-                >
+                <div className="flex flex-col gap-4 shadow-lg py-8 px-6 mx-4 rounded-xl bg-primary/10 relative">
                   <div className="mb-4">
-                    <img
+                    <Image
                       src={data.img}
-                      alt=""
+                      alt={data.name}
+                      width={80}
+                      height={80}
                       className="rounded-full w-20 h-20"
                     />
                   </div>
-                  {/* content section */}
                   <div className="flex flex-col items-center gap-4">
                     <div className="space-y-3">
                       <p className="text-xs text-gray-500">{data.text}</p>
-                      <h1 className="text-xl font-bold text-black/80  font-cursive2">
+                      <h2 className="text-xl font-bold text-black/80 font-cursive2">
                         {data.name}
-                      </h1>
+                      </h2>
                     </div>
                   </div>
                   <p className="text-black/20 text-9xl font-serif absolute top-0 right-0">
@@ -115,6 +91,4 @@ const Testimonials = () => {
       </div>
     </div>
   );
-};
-
-export default Testimonials;
+}

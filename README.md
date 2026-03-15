@@ -1,14 +1,8 @@
-
-# Coffee Shop 2 Landing Page - React, Vite, TailwindCSS Frontend Project
+# Coffee Shop Landing Page 2 - Next.js, TypeScript, TailwindCSS Frontend Project
 
 A modern, responsive coffee shop landing page built with React, Vite, and Tailwind CSS. This project demonstrates best practices in React component structure, animation, and UI/UX, making it a great template for learning, customization, and real-world use.
 
 - **Live Demo:** [https://coffeelover-cafe.netlify.app/](https://coffeelover-cafe.netlify.app/)
-
-*Note: View my Coffee Shop 1 template for another showcase of my design and development skills:*
-
-- **Live Demo:** [https://coffeeshop-arnob.vercel.app/](https://coffeeshop-arnob.vercel.app/)
-- **GitHub Repo:** [https://github.com/arnobt78/CoffeeShop-1--TailwindCSS-Fundamental-Project-7](https://github.com/arnobt78/CoffeeShop-1--TailwindCSS-Fundamental-Project-7)
 
 ![Screenshot 2025-07-28 at 00 31 25](https://github.com/user-attachments/assets/fb885ac2-9e72-4630-a2f9-8e7e1dd526d6)
 ![Screenshot 2025-07-28 at 00 32 10](https://github.com/user-attachments/assets/7775e932-35b6-4912-a5e9-46ec7bde2f52)
@@ -163,8 +157,8 @@ coffee-cafe-main/
 Each component is self-contained and can be imported into other React projects:
 
 ```jsx
-import Hero from './components/Hero/Hero';
-import Services from './components/Services/Services';
+import Hero from "./components/Hero/Hero";
+import Services from "./components/Services/Services";
 // ...etc
 ```
 
