@@ -3,7 +3,7 @@
  * as const makes the object readonly and literal types. Single source of truth for images.
  */
 export const ASSETS = {
-  logo: "/coffee_logo.png",
+  logo: "/favicon.ico",
   heroImage: "/coffee2.png",
   bannerImage: "/coffee-white.png",
   bannerBg: "/coffee-texture.jpg",

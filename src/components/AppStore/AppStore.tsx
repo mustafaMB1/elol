@@ -14,7 +14,7 @@ const backgroundStyle: React.CSSProperties = {
 };
 
 /**
- * AppStore – promo strip: "Coffee Cafe is available for Android and IOS" + Play Store & App Store badge images.
+ * AppStore promo strip with Play Store and App Store badge images.
  * Links (href="#") are placeholders; replace with real store URLs when deploying.
  */
 export function AppStore() {
@@ -27,14 +27,14 @@ export function AppStore() {
             data-aos-duration="300"
             className="space-y-6 max-w-xl mx-auto"
           >
-            <h1 className="text-2xl text-center sm:text-left sm:text-4xl font-semibold text-white/90 pl-3">
-              Coffee Cafe is available for Android and IOS
+            <h1 className="text-2xl text-center sm:text-right sm:text-4xl font-semibold text-white/90 pr-3">
+              اطلب قهوتك المفضلة من تطبيق أيلول كوفي
             </h1>
             <div className="flex flex-wrap justify-center sm:justify-start items-center">
               <a href="#">
                 <Image
                   src={ASSETS.playStoreImg}
-                  alt="Play store"
+                  alt="تحميل التطبيق من متجر Google Play"
                   width={200}
                   height={80}
                   className="max-w-[150px] sm:max-w-[120px] md:max-w-[200px]"
@@ -43,7 +43,7 @@ export function AppStore() {
               <a href="#">
                 <Image
                   src={ASSETS.appStoreImg}
-                  alt="App store"
+                  alt="تحميل التطبيق من متجر App Store"
                   width={200}
                   height={80}
                   className="max-w-[150px] sm:max-w-[120px] md:max-w-[200px]"

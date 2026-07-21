@@ -1,5 +1,5 @@
 /**
- * Shared TypeScript interfaces for the Coffee Cafe app.
+ * Shared TypeScript interfaces for the Aylol Coffee app.
  * Used by src/data/* and components so props and data are type-safe (no 'any').
  */
 
@@ -19,11 +19,12 @@ export interface ServiceItem {
   aosDelay: string;
 }
 
-/** One testimonial: name, quote text, img URL (can be external e.g. picsum.photos) */
-export interface TestimonialItem {
+/** One product card in Products carousel. */
+export interface ProductItem {
   id: number;
   name: string;
-  text: string;
+  ingredients: string;
+  price: string;
   img: string;
 }
 

@@ -9,7 +9,7 @@ import { ASSETS } from "@/lib/constants";
 /* Inline style object for dynamic bg image (Tailwind can't use ASSETS in class names). Typed as CSSProperties for TS */
 const bgImageStyle: React.CSSProperties = {
   backgroundImage: `url(${ASSETS.bannerBg})`,
-  backgroundColor: "#270c03",
+  backgroundColor: "#18273d",
   backgroundPosition: "center",
   backgroundRepeat: "no-repeat",
   backgroundSize: "cover",
@@ -26,13 +26,13 @@ export function Banner() {
     <>
       <span id="about" />
       <div style={bgImageStyle}>
-        <div className="min-h-[550px] flex justify-center items-center py-12 sm:py-0">
+        <div className="min-h-[550px] flex justify-center items-center py-12 sm:py-0 bg-brandDark/85 text-white">
           <div className="container">
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
               <div data-aos="zoom-in">
                 <Image
                   src={ASSETS.bannerImage}
-                  alt="Premium blend coffee"
+                  alt="قهوة محضرة بعناية"
                   width={430}
                   height={430}
                   className="max-w-[430px] w-full mx-auto drop-shadow-[10px_-10px_12px_rgba(0,0,0,1)] spin"
@@ -43,50 +43,49 @@ export function Banner() {
                   data-aos="fade-up"
                   className="text-3xl sm:text-4xl font-bold font-cursive"
                 >
-                  Premium Blend Coffee
+                  قهوة مختصة بروح هادئة
                 </h1>
                 <p
                   data-aos="fade-up"
-                  className="text-sm text-gray-500 tracking-wide leading-5"
+                  className="text-sm text-white/75 tracking-wide leading-5"
                 >
-                  Lorem ipsum, dolor sit amet consectetur adipisicing elit.
-                  Eaque reiciendis inventore iste ratione ex alias quis magni at
-                  optio
+                  نختار حبوب القهوة بعناية ونحضّر كل كوب بتوازن بين النكهة،
+                  القوام، ودرجة التحميص. المكان مصمم ليكون مريحاً لصباح هادئ،
+                  جلسة عمل، أو لقاء قصير مع الأصدقاء.
                 </p>
                 <div className="grid grid-cols-2 gap-6">
                   <div className="space-y-5">
                     <div data-aos="fade-up" className="flex items-center gap-3">
-                      <GiCoffeeBeans className="text-2xl h-12 w-12 shadow-sm p-3 rounded-full bg-amber-100 text-amber-800" />
-                      <span>Premium Coffee</span>
+                      <GiCoffeeBeans className="text-2xl h-12 w-12 shadow-sm p-3 rounded-full bg-white text-primary" />
+                      <span>حبوب مختارة</span>
                     </div>
                     <div
                       data-aos="fade-up"
                       data-aos-delay="300"
                       className="flex items-center gap-3"
                     >
-                      <FaMugHot className="text-2xl h-12 w-12 shadow-sm p-3 rounded-full bg-orange-200 text-orange-800" />
-                      <span>Hot Coffee</span>
+                      <FaMugHot className="text-2xl h-12 w-12 shadow-sm p-3 rounded-full bg-brandSoft text-secondary" />
+                      <span>مشروبات ساخنة</span>
                     </div>
                     <div
                       data-aos="fade-up"
                       data-aos-delay="500"
                       className="flex items-center gap-3"
                     >
-                      <IoSnow className="text-2xl h-12 w-12 shadow-sm p-3 rounded-full bg-sky-100 text-sky-700" />
-                      <span>Cold Coffee</span>
+                      <IoSnow className="text-2xl h-12 w-12 shadow-sm p-3 rounded-full bg-primary/25 text-white" />
+                      <span>مشروبات باردة</span>
                     </div>
                   </div>
                   <div
                     data-aos="slide-left"
-                    className="border-l-4 border-primary/50 pl-6 space-y-2"
+                    className="border-r-4 border-white/50 pr-6 space-y-2"
                   >
                     <h2 className="text-2xl font-semibold font-cursive">
-                      Tea Lover
+                      لمحبي الهدوء
                     </h2>
-                    <p className="text-sm text-gray-500">
-                      Much like writing code, brewing the perfect cup of tea
-                      requires patience, precision, and a dash of passion to
-                      create a comforting blend of flavors.
+                    <p className="text-sm text-white/75">
+                      سواء كنت تبدأ نهارك أو تبحث عن استراحة لطيفة، ستجد عندنا
+                      نكهات واضحة وأجواء تساعدك على الاسترخاء والتركيز.
                     </p>
                   </div>
                 </div>

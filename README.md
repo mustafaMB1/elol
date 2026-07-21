@@ -1,4 +1,4 @@
-# Coffee Shop Landing Page 2 - Next.js, TypeScript, TailwindCSS Frontend Project
+# أيلول كوفي - Next.js, TypeScript, TailwindCSS Frontend Project
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Next.js](https://img.shields.io/badge/Next.js-16.1.6-black)](https://nextjs.org/)
@@ -37,7 +37,7 @@ A modern, responsive coffee shop landing page built with **Next.js**, **TypeScri
 
 ## Project Summary
 
-**Coffee Cafe** is a visually appealing, single-page web app for a coffee shop. It features animated sections (Hero, Services, Banner, App Store promo, Testimonials, Footer), a mobile-friendly layout, and reusable React components. The app uses the **Next.js App Router** with one route: the home page (`/`). There is **no backend or API**—all content comes from TypeScript data files and static assets. The project is ideal for learning modern frontend development, rapid prototyping, or as a starting point for your own business site.
+**أيلول كوفي** is a visually appealing, single-page web app for a coffee shop. It features animated sections (Hero, Services, Banner, Products, Footer), a mobile-friendly layout, and reusable React components. The app uses the **Next.js App Router** with one route: the home page (`/`). There is **no backend or API**—all content comes from TypeScript data files and static assets. The project is ideal for learning modern frontend development, rapid prototyping, or as a starting point for your own business site.
 
 ---
 
@@ -76,7 +76,7 @@ A modern, responsive coffee shop landing page built with **Next.js**, **TypeScri
 ## Project Structure
 
 ```bash
-coffeeshop-ui-2/
+aylol-coffee/
 ├── public/                    # Static assets (favicon, images)
 │   ├── favicon.ico
 │   ├── coffee_logo.png
@@ -129,7 +129,7 @@ coffeeshop-ui-2/
 
    ```bash
    git clone <repository-url>
-   cd coffeeshop-ui-2
+   cd aylol-coffee
    npm install
    ```
 
@@ -210,7 +210,7 @@ Next.js automatically loads `.env.local` in development and in production on Ver
 
 ### AppStore (`src/components/AppStore/AppStore.tsx`)
 
-- **Purpose:** Promo strip for “Coffee Cafe is available for Android and IOS” with Play Store and App Store badge images.
+- **Purpose:** Promo strip for “أيلول كوفي is available for Android and IOS” with Play Store and App Store badge images.
 - **Data:** `ASSETS` for background and badge URLs.
 - **Learning:** Responsive image sizing, background image from constants.
 

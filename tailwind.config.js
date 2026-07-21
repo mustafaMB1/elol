@@ -6,17 +6,19 @@ const config = {
     extend: {
       fontFamily: {
         /* Used as font-cursive, font-cursive2 in components; load in globals.css */
-        sans: ["Poppins", "sans-serif"],
-        cursive: ["Pacifico", "Sriracha", "cursive"],
-        cursive2: ["Sriracha", "cursive"],
+        sans: ["Cairo", "sans-serif"],
+        cursive: ["Cairo", "sans-serif"],
+        cursive2: ["Cairo", "sans-serif"],
       },
       colors: {
         /* Brand colors: primary/secondary for buttons and gradients; brandDark for hero/banner bg */
-        primary: "#854d3d",
-        secondary: "#4a1e1b",
-        brandDark: "#270c03",
-        dark: "#1e1e1e",
-        light: "#f5f5f5",
+        primary: "rgb(117 151 196)",
+        secondary: "#4f6f9b",
+        brandDark: "#18273d",
+        brandSoft: "#e8eef7",
+        brandMist: "#f6f9fd",
+        dark: "#172033",
+        light: "#ffffff",
       },
       container: {
         center: true,

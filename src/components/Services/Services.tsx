@@ -12,11 +12,11 @@ export function Services() {
     <>
       {/* Anchor for in-page link from Navbar (e.g. /#services) */}
       <span id="services" />
-      <div className="py-10">
+      <div className="py-10 bg-brandMist">
         <div className="container">
           <div className="text-center mb-20">
-            <h1 className="text-4xl font-bold font-cursive text-gray-800">
-              Best Coffee For You
+            <h1 className="text-4xl font-bold font-cursive text-dark">
+              مشروبات نرشحها لك
             </h1>
           </div>
           {/* group = parent for group-hover on child; key required for list items in React */}
@@ -26,7 +26,7 @@ export function Services() {
                 key={service.id}
                 data-aos="fade-up"
                 data-aos-delay={service.aosDelay}
-                className="rounded-2xl bg-white hover:bg-primary hover:text-white relative shadow-xl duration-high group max-w-[300px]"
+                className="rounded-2xl bg-white hover:bg-primary hover:text-white relative shadow-xl shadow-primary/10 duration-high group max-w-[300px]"
               >
                 <div className="h-[122px]">
                   <Image
@@ -39,7 +39,7 @@ export function Services() {
                 </div>
                 <div className="p-4 text-center">
                   <h2 className="text-xl font-bold">{service.name}</h2>
-                  <p className="text-gray-500 group-hover:text-white duration-high text-sm line-clamp-2">
+                  <p className="text-dark/60 group-hover:text-white duration-high text-sm line-clamp-2">
                     {service.description}
                   </p>
                 </div>

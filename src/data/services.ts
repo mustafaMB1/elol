@@ -7,25 +7,25 @@ export const servicesData: ServiceItem[] = [
   {
     id: 1,
     img: "/coffee2.png",
-    name: "Espresso",
+    name: "إسبريسو",
     description:
-      "Lorem ipsum dolor sit amet ipsum dolor sit ametipsum dolor sit amet ipsum dolor sit amet.",
+      "جرعة مركزة بطعم غني وقوام ناعم، مناسبة لبداية يوم سريعة وواضحة.",
     aosDelay: "100",
   },
   {
     id: 2,
     img: "/coffee2.png",
-    name: "Americano",
+    name: "أمريكانو",
     description:
-      "Lorem ipsum dolor sit amet ipsum dolor sit ametipsum dolor sit amet ipsum dolor sit amet",
+      "قهوة خفيفة ومتوازنة لمحبي النكهة الهادئة التي ترافق العمل والقراءة.",
     aosDelay: "300",
   },
   {
     id: 3,
     img: "/coffee2.png",
-    name: "Cappuccino",
+    name: "كابتشينو",
     description:
-      "Lorem ipsum dolor sit amet ipsum dolor sit ametipsum dolor sit amet ipsum dolor sit amet",
+      "مزيج دافئ من الإسبريسو والحليب المخملي مع رغوة ناعمة ولمسة أنيقة.",
     aosDelay: "500",
   },
 ];

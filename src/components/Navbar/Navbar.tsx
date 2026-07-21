@@ -5,16 +5,11 @@ import { FaCoffee } from "react-icons/fa";
 import { navMenuItems } from "@/data/menu";
 import { ASSETS } from "@/lib/constants";
 
-/**
- * Navbar – top bar with logo, nav links, and Order button.
- * Uses Next.js Image for optimized logo; data from @/data/menu; AOS for fade-down on scroll.
- */
 export function Navbar() {
   return (
-    <div className="bg-gradient-to-r from-secondary to-secondary/90 shadow-md bg-gray-900 text-white">
+    <div className="bg-gradient-to-r from-brandDark via-secondary to-primary shadow-md text-white">
       <div className="container py-2">
         <div className="flex justify-between items-center">
-          {/* Logo + brand name. data-aos-once="true" = animate only once when in view */}
           <div data-aos="fade-down" data-aos-once="true">
             <a
               href="#"
@@ -22,15 +17,14 @@ export function Navbar() {
             >
               <Image
                 src={ASSETS.logo}
-                alt="Coffee Cafe logo"
-                width={56}
-                height={56}
+                alt="شعار أيلول كوفي"
+                width={110}
+                height={110}
                 className="w-14"
               />
-              Coffee Cafe
+              أيلول كوفي
             </a>
           </div>
-          {/* Nav links (hidden on small screens) + Order CTA. key={menu.id} required when mapping */}
           <div
             data-aos="fade-down"
             data-aos-once="true"
@@ -51,9 +45,9 @@ export function Navbar() {
             </ul>
             <button
               type="button"
-              className="bg-primary/70 hover:scale-105 duration-200 text-white px-4 py-2 rounded-full flex items-center gap-3"
+              className="bg-white/15 hover:bg-white/25 border border-white/30 hover:scale-105 duration-200 text-white px-4 py-2 rounded-full flex items-center gap-3"
             >
-              Order
+              اطلب الآن
               <FaCoffee className="text-xl text-white drop-shadow-sm cursor-pointer" />
             </button>
           </div>
